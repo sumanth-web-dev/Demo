@@ -10,6 +10,7 @@ import { About } from './pages/About/About'
 import { SolutionsPage } from './pages/Solutions/Solutions'
 import { TechnologyPage } from './pages/Technology/Technology'
 import { ProjectsPage } from './pages/Projects/Projects'
+import { ProductsPage } from './pages/Products/Products'
 import { IndustriesPage } from './pages/Industries/Industries'
 import { InsightsPage } from './pages/Insights/Insights'
 import { Audit } from './pages/Audit/Audit'
@@ -53,6 +54,7 @@ function App() {
           <Route path="/solutions" element={<SolutionsPage />} />
           <Route path="/technology" element={<TechnologyPage />} />
           <Route path="/projects" element={<ProjectsPage />} />
+          <Route path="/products" element={<ProductsPage />} />
           <Route path="/industries" element={<IndustriesPage />} />
           <Route path="/insights" element={<InsightsPage />} />
           <Route path="/audit" element={<Audit />} />

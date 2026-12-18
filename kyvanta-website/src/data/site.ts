@@ -41,6 +41,7 @@ export const navigation = [
   { label: 'Solutions', path: '/solutions' },
   { label: 'Industries', path: '/industries' },
   { label: 'Work', path: '/projects' },
+  { label: 'Products', path: '/products' },
   { label: 'Insights', path: '/insights' },
   { label: 'About', path: '/about' },
 ]
